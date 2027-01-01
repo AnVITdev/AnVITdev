@@ -1,6 +1,6 @@
-![AnVITdev](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0891b2&height=170&section=header&text=AnVITdev&fontSize=44&fontColor=ffffff)
+![AnVITdev signature](https://readme-typing-svg.demolab.com?font=Great+Vibes&size=72&duration=3500&pause=100000&color=E6F7FF&background=0D1117&center=true&vCenter=true&width=1000&height=180&lines=AnVITdev)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=600&lines=Building+for+learning;Creating+useful+tools;Making+the+web+more+playful)](https://github.com/AnVITdev)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=1000&lines=Building+for+learning;Creating+useful+tools;Making+the+web+more+playful)](https://github.com/AnVITdev)
 
 ## Hi, I'm An
 
@@ -8,15 +8,15 @@ I build projects for learning, productivity and play — from AI-assisted study 
 
 ![Learning](https://img.shields.io/badge/Learning-2563EB?style=for-the-badge) ![Productivity](https://img.shields.io/badge/Productivity-0891B2?style=for-the-badge) ![Play](https://img.shields.io/badge/Play-0F766E?style=for-the-badge)
 
-## Selected projects
+## ✨ What I build
 
-| Project | What it does |
-| :--- | :--- |
-| [Learn code step by step](https://github.com/AnVITdev/Learn-code-step-by-step) | A Socratic Python learning workspace. |
-| [Góc nhỏ](https://github.com/AnVITdev/goc-nho) | Offline-first utilities for study, money and work. |
-| [DeepTutorAI](https://github.com/AnVITdev/DeeptutorAI_connectwithAPIkey) | A personalized AI Japanese tutor. |
-| [GameVerse](https://github.com/AnVITdev/Gameverse) | Browser mini-games and a 360° 3D zone. |
-| [Nihongoniva](https://github.com/AnVITdev/nihongoniva) | Japanese practice for JLPT N5. |
+🎓 **Learning by doing** — [Learn code step by step](https://github.com/AnVITdev/Learn-code-step-by-step) is a Socratic Python workspace with an isolated sandbox, AST verification and four-level hints.
+
+🗾 **Learning languages** — [NihongoNiva](https://github.com/AnVITdev/nihongoniva) takes beginners from kana to short conversations, with speaking practice and an N5 exam.
+
+🧰 **Tools for everyday life** — [Góc nhỏ](https://github.com/AnVITdev/goc-nho) brings offline-first utilities for study, money and work together.
+
+🎮 **Playful experiments** — [GameVerse](https://github.com/AnVITdev/Gameverse) combines browser mini-games with a 360° 3D zone.
 
 ## Tech across my repositories
 
