@@ -1,36 +1,39 @@
-![AnVITdev signature](https://readme-typing-svg.demolab.com?font=Great+Vibes&size=72&duration=3500&pause=100000&color=E6F7FF&background=0D1117&center=true&vCenter=true&width=1000&height=180&lines=AnVITdev)
+<p align="center">
+  <img src="assets/after-hours.svg" width="100%" alt="AnVITdev — a pixel art cat and a computer overlooking the city at dusk">
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=1000&lines=Building+for+learning;Creating+useful+tools;Making+the+web+more+playful)](https://github.com/AnVITdev)
+<p align="center">
+  <strong>Hi, I’m An!</strong> I build tools for study sessions and games for the breaks in between.
+</p>
 
-## Hi, I'm An
+<h2>Selected projects</h2>
 
-I build projects for learning, productivity and play — from AI-assisted study tools to offline-first apps and web games.
+<p>
+  <a href="https://github.com/AnVITdev/Learn-code-step-by-step"><img align="left" width="54" src="assets/stepwise.svg" alt="StepWise repository"></a>
+  <strong><a href="https://github.com/AnVITdev/Learn-code-step-by-step">StepWise</a></strong> · <a href="https://learn-code-step-by-step.vercel.app/">Try it&nbsp;↗</a><br>
+  Practice Python with four levels of hints.<br>
+  <code>Python</code> <code>FastAPI</code>
+</p>
 
-![Learning](https://img.shields.io/badge/Learning-2563EB?style=for-the-badge) ![Productivity](https://img.shields.io/badge/Productivity-0891B2?style=for-the-badge) ![Play](https://img.shields.io/badge/Play-0F766E?style=for-the-badge)
+<p>
+  <a href="https://github.com/AnVITdev/nihongoniva"><img align="left" width="54" src="assets/nihongoniva.svg" alt="NihongoNiva repository"></a>
+  <strong><a href="https://github.com/AnVITdev/nihongoniva">NihongoNiva</a></strong> · <a href="https://nihongoniva.vercel.app/learn.html">Lessons&nbsp;↗</a><br>
+  Learn kana and practice speaking Japanese.<br>
+  <code>JavaScript</code> <code>Whisper</code>
+</p>
 
-## ✨ What I build
+<p>
+  <a href="https://github.com/AnVITdev/goc-nho"><img align="left" width="54" src="assets/goc-nho.svg" alt="Góc nhỏ repository"></a>
+  <strong><a href="https://github.com/AnVITdev/goc-nho">Góc nhỏ</a></strong> · <a href="https://goc-nho-ochre.vercel.app/">Open app&nbsp;↗</a><br>
+  12 offline tools for study, work and budgeting.<br>
+  <code>JavaScript</code> <code>PWA</code>
+</p>
 
-🎓 **Learning by doing** — [Learn code step by step](https://github.com/AnVITdev/Learn-code-step-by-step) is a Socratic Python workspace with an isolated sandbox, AST verification and four-level hints.
+<p>
+  <a href="https://github.com/AnVITdev/Gameverse"><img align="left" width="54" src="assets/gameverse.svg" alt="GameVerse repository"></a>
+  <strong><a href="https://github.com/AnVITdev/Gameverse">GameVerse</a></strong> · <a href="https://gameverse-gray-six.vercel.app/">Play&nbsp;↗</a><br>
+  55+ web games, from puzzles to 3D adventures.<br>
+  <code>TypeScript</code> <code>Vite</code>
+</p>
 
-🗾 **Learning languages** — [NihongoNiva](https://github.com/AnVITdev/nihongoniva) takes beginners from kana to short conversations, with speaking practice and an N5 exam.
-
-🧰 **Tools for everyday life** — [Góc nhỏ](https://github.com/AnVITdev/goc-nho) brings offline-first utilities for study, money and work together.
-
-🎮 **Playful experiments** — [GameVerse](https://github.com/AnVITdev/Gameverse) combines browser mini-games with a 360° 3D zone.
-
-## Tech across my repositories
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-
-![Tech icons](https://skillicons.dev/icons?i=python,typescript,javascript,react&theme=dark)
-
-## GitHub at a glance
-
-![Followers](https://img.shields.io/github/followers/AnVITdev?style=for-the-badge&logo=github&color=0891b2) ![Stars](https://img.shields.io/github/stars/AnVITdev?style=for-the-badge&logo=github&color=2563eb)
-
-![GitHub streak](https://streak-stats.demolab.com?user=AnVITdev&theme=tokyonight&hide_border=true)
-
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AnVITdev&theme=tokyo-night&hide_border=true)
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0891b2&height=100&section=footer)
+<p align="center"><a href="https://github.com/AnVITdev?tab=repositories">All repositories</a></p>
